@@ -1,8 +1,9 @@
-# IntelliJ
 .idea/
 *.iml
 
 # Python
 __pycache__/
 venv/
-.env
+.env.idea/
+*.iml
+hashes.txt
